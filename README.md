@@ -41,18 +41,19 @@ Here on GitHub I share the tools, notebooks, and training materials I build alon
 
 ## 🚀 Featured Work
 
+- **[Dataset Builder](https://github.com/bymwanzam/Dataset_Builder)** — a DHIS2 app for building data sets and custom data entry forms like a spreadsheet: drag data elements onto a sheet, merge cells, add colours, paste from Excel, and create indicators in place. Forms are saved as plain DHIS2 custom-form HTML, so they work without the app installed.
 - **Spatial Disease Modelling with R** — a five-module training course and web app for district-level malaria analysis using DHIMS2 data: data preparation, exploratory spatial analysis, risk mapping, hotspot detection, and next-month forecasting. Runs in Google Colab or as a Dockerised app.
 - **Geospatial R & QGIS Resources** — curated learning paths for mapping, spatial analysis, health data, and offline geocoding in R and QGIS.
 
-<!-- Add links once the repos are public, e.g.
-- [Spatial Disease Modelling with R](https://github.com/<your-username>/<repo-name>)
--->
+➡️ More projects on my [GitHub repositories page](https://github.com/bymwanzam?tab=repositories).
 
 ## ☀️ Let's Connect
 
 Working on health data, disease mapping, spatial analysis, or data training? I'm always happy to collaborate, swap ideas, or help make data easier to understand.
 
-<!-- Add your links, e.g.
+[![GitHub](https://img.shields.io/badge/GitHub-bymwanzam-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bymwanzam)
+
+<!-- Add more links, e.g.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/<your-handle>)
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@<your-channel>)
 -->
